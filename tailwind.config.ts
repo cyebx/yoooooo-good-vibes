@@ -57,6 +57,17 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        calc: {
+          display: "hsl(var(--calc-display))",
+          number: "hsl(var(--calc-number))",
+          "number-hover": "hsl(var(--calc-number-hover))",
+          operator: "hsl(var(--calc-operator))",
+          "operator-hover": "hsl(var(--calc-operator-hover))",
+          equals: "hsl(var(--calc-equals))",
+          "equals-hover": "hsl(var(--calc-equals-hover))",
+          clear: "hsl(var(--calc-clear))",
+          "clear-hover": "hsl(var(--calc-clear-hover))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
